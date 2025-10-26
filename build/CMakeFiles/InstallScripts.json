@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Projects/TCPFlowVisualizer/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
